@@ -1,4 +1,8 @@
 fastapi
 uvicorn[standard]
 pydantic-settings
-SQLAlchemy>=2.0
+SQLAlchemy
+alembic
+psycopg2-binary
+python-dotenv
+email-validator

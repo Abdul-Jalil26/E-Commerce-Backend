@@ -1,6 +1,6 @@
 from app.db.base import Base
 from app.db.session import engine
-from app.models import user  # noqa: F401  # Ensure model registration.
+from app.models import user  
 
 
 def init_db() -> None:
